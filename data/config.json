@@ -1,0 +1,16 @@
+{
+  "build": "qenm-86b055",
+  "stack": [
+    "javascript",
+    "java",
+    "ruby",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 875,
+  "rev": "g9ca-2de2"
+}
